@@ -1,18 +1,32 @@
+PROPRIETARY AND CONFIDENTIAL SOFTWARE LICENSE
+
 Copyright (c) 2026 Rayan El habib
 All Rights Reserved.
 
-This software and associated documentation files (the "Software") are proprietary and confidential. 
-No part of this Software may be reproduced, distributed, copied, modified, or transmitted in any form 
-or by any means, including photocopying, recording, or other electronic or mechanical methods, 
-without the prior written permission of the copyright owner, Rayan El habib.
+1. OWNERSHIP & RESTRICTIONS
+This software, including all associated documentation, source code, and assets (the "Software"), is the exclusive intellectual property of Rayan El habib. It is strictly proprietary and confidential.
 
-The publication of this Software on GitHub (or any other platform) is strictly for portfolio 
-and demonstration purposes. It does not grant any rights to use, copy, modify, merge, publish, 
-distribute, sublicense, and/or sell copies of the Software.
+The publication of this source code on GitHub (or any other public repository) does NOT grant any explicit or implicit rights to the public. It is made available solely for demonstration, portfolio review, and transparency purposes.
 
-Unauthorized copying of this repository's files, via any medium, is strictly prohibited.
+2. PROHIBITED ACTIONS
+Without explicit, prior written permission from the copyright holder, you are explicitly PROHIBITED from:
+- Copying or reproducing the Software, in whole or in part.
+- Modifying, adapting, translating, or creating derivative works from the Software.
+- Distributing, publishing, sublicensing, sharing, or selling the Software.
+- Using the Software for any commercial, non-commercial, educational, academic, or personal purposes.
+- Deploying, hosting, or executing the Software in any environment.
 
-For any inquiries or permission requests, please contact the author via the following channels:
-GitHub: https://github.com/rayanelhabib/
-Instagram: https://www.instagram.com/skz_rayan23/
-Linkedin: https://www.linkedin.com/in/rayan-el-habib/
+3. FORKING AND VIEWING
+In accordance with GitHub's Terms of Service, you are permitted to view and fork this repository. However, you may NOT use the code for any purpose other than viewing it on GitHub. Any fork must retain this exact LICENSE file unmodified and intact.
+
+4. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+5. CONTACT & PERMISSION
+For inquiries, licensing requests, business proposals, or to request explicit permission to use any part of this Software, please contact the author directly via the following channels:
+
+- GitHub: https://github.com/rayanelhabib/
+- LinkedIn: https://www.linkedin.com/in/rayan-el-habib/
+- Instagram: https://www.instagram.com/skz_rayan23/
+
+Any unauthorized use, copying, or distribution of this Software constitutes a severe violation of copyright law and will be subject to strict legal action.
